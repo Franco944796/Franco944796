@@ -24,7 +24,7 @@
   <a href="https://github.com/soxoj/maigret/pull/3673"><code>#3673</code></a> · El check de Anilist ahora usa la API GraphQL<br>
   <a href="https://github.com/soxoj/maigret/pull/3672"><code>#3672</code></a> · Check de chaos.social: la instancia rechazaba los headers por defecto<br>
   <a href="https://github.com/soxoj/maigret/pull/3666"><code>#3666</code></a> · Cuatro checks con marcadores de "no encontrado" desactualizados<br>
-  <a href="https://github.com/soxoj/maigret/pull/3665"><code>#3665</code></a> · Check de Metacritic: su marcador de perfil ya no existía<br>
+  <sub>+ 1 más</sub><br>
 <sub>Python · OSINT · checks de sitios</sub>
     </td>
   </tr>
@@ -39,6 +39,8 @@
 
 <!--
 Para agregar un PR nuevo, copiá una línea de PR de la tarjeta del repo y cambiá el número, el link y la descripción.
+Mostrá como máximo 3 PRs por repo: si ya hay 3, reemplazá el más viejo y sumá 1 al "+ N más" (o agregá <sub>+ 1 más</sub><br> si no estaba).
+Actualizá también el total de PRs al lado del nombre del repo.
 Para un repo nuevo, copiá un bloque <td> entero. Cada <tr> lleva dos repos; para una fila nueva agregá otro <tr>.
 Acordate de actualizar los totales de arriba.
 -->
