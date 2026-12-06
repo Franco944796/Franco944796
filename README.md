@@ -7,25 +7,32 @@
 ### Contribuciones Open Source
 
 <p>
-  <strong>7</strong> PRs mergeados&nbsp;&nbsp;·&nbsp;&nbsp;<strong>2</strong> repositorios&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AFranco944796&type=pullrequests">ver todos</a>
+  <strong>8</strong> PRs mergeados&nbsp;&nbsp;·&nbsp;&nbsp;<strong>3</strong> repositorios&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AFranco944796&type=pullrequests">ver todos</a>
 </p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/projectdiscovery/nuclei-templates"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de ProjectDiscovery"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><strong>nuclei-templates</strong></a> · 3 PRs mergeados · <a href="https://github.com/projectdiscovery/nuclei-templates/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei-templates?style=flat&label=stars&color=7a0000" alt="Estrellas de projectdiscovery/nuclei-templates"></a><br>
+<a href="https://github.com/projectdiscovery/nuclei-templates"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de ProjectDiscovery"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><strong>nuclei-templates</strong></a> · 3 PRs · <a href="https://github.com/projectdiscovery/nuclei-templates/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei-templates?style=flat&label=stars&color=7a0000" alt="Estrellas de projectdiscovery/nuclei-templates"></a><br>
   <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18255"><code>#18255</code></a> · Voila: Local File Inclusion (CVE-2024-30265)<br>
   <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18254"><code>#18254</code></a> · mitmweb: acceso no autenticado a la interfaz web<br>
   <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18253"><code>#18253</code></a> · devpi: login con credenciales por defecto<br>
 <sub>YAML · templates de Nuclei · CVE · misconfiguraciones</sub>
     </td>
     <td width="50%" valign="top">
-<a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de Maigret"></a> <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 4 PRs mergeados · <a href="https://github.com/soxoj/maigret/stargazers"><img src="https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=stars&color=7a0000" alt="Estrellas de soxoj/maigret"></a><br>
+<a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de Maigret"></a> <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 4 PRs · <a href="https://github.com/soxoj/maigret/stargazers"><img src="https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=stars&color=7a0000" alt="Estrellas de soxoj/maigret"></a><br>
   <a href="https://github.com/soxoj/maigret/pull/3673"><code>#3673</code></a> · El check de Anilist ahora usa la API GraphQL<br>
   <a href="https://github.com/soxoj/maigret/pull/3672"><code>#3672</code></a> · Check de chaos.social: la instancia rechazaba los headers por defecto<br>
   <a href="https://github.com/soxoj/maigret/pull/3666"><code>#3666</code></a> · Cuatro checks con marcadores de "no encontrado" desactualizados<br>
   <a href="https://github.com/soxoj/maigret/pull/3665"><code>#3665</code></a> · Check de Metacritic: su marcador de perfil ya no existía<br>
 <sub>Python · OSINT · checks de sitios</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+<a href="https://github.com/HTTPArchive/wappalyzer"><img src="https://github.com/HTTPArchive.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de HTTP Archive"></a> <a href="https://github.com/HTTPArchive/wappalyzer"><strong>Wappalyzer</strong></a> · 1 PR · <a href="https://github.com/HTTPArchive/wappalyzer/stargazers"><img src="https://img.shields.io/github/stars/HTTPArchive/wappalyzer?style=flat&label=stars&color=7a0000" alt="Estrellas de HTTPArchive/wappalyzer"></a><br>
+  <a href="https://github.com/HTTPArchive/wappalyzer/pull/437"><code>#437</code></a> · Las pruebas de WebPageTest corren solo sobre los primeros 5 sitios<br>
+<sub>JavaScript · detección de tecnologías web · CI</sub>
     </td>
   </tr>
 </table>
