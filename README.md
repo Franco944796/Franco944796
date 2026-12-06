@@ -79,7 +79,7 @@ Dejá las líneas pegadas (sin renglón vacío entre ellas) para que se vean una
 
 ### Estadísticas
 
-![](https://github.com/Franco944796/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
-![](https://github.com/Franco944796/github-stats/blob/generated/overview.svg#gh-light-mode-only)
-![](https://github.com/Franco944796/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
-![](https://github.com/Franco944796/github-stats/blob/generated/languages.svg#gh-light-mode-only)
+<p>
+<img src="https://github.com/Franco944796/github-stats/blob/generated/overview.svg?raw=true" alt="Estadísticas de GitHub" width="49%"/>
+<img src="https://github.com/Franco944796/github-stats/blob/generated/languages.svg?raw=true" alt="Lenguajes más usados" width="49%"/>
+</p>
