@@ -1,0 +1,45 @@
+<svg width="900" height="232" viewBox="0 0 900 232" xmlns="http://www.w3.org/2000/svg">
+<title>Franco · Ciberseguridad · Pentesting Web en formación</title>
+<style>
+.title { font: 13px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; fill: #b8b8b8; }
+.term { overflow: hidden; font: 17px/25px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; color: #e6e6e6; white-space: nowrap; }
+.g { color: #3fd36b; }
+.u { color: #4a9eff; font-weight: 700; }
+.p { color: #ffffff; font-weight: 700; }
+.dim { color: #6f6f6f; }
+.type { display: inline-block; overflow: hidden; vertical-align: bottom; }
+.show { opacity: 0; animation: show 0.01s linear forwards; }
+.cursor { display: inline-block; width: 1ch; height: 19px; vertical-align: -3px; background: #e6e6e6; animation: blink 1s step-end infinite; }
+.name { font-size: 46px; line-height: 54px; font-weight: 800; color: #ffffff; }
+.desc { color: #ff6b6b; }
+@keyframes type { from { width: 0; } }
+@keyframes show { to { opacity: 1; } }
+@keyframes grow { from { width: 0; } }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .type, .show, .bar, .cursor { animation: none !important; opacity: 1; }
+}
+</style>
+<defs>
+<clipPath id="card"><rect x="0.5" y="0.5" width="899" height="231" rx="6" /></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="899" height="231" rx="6" fill="#121212" stroke="#2a2a2a" />
+<rect x="0" y="0" width="900" height="32" fill="#1f1f1f" clip-path="url(#card)" />
+<line x1="0" y1="32" x2="900" y2="32" stroke="#2a2a2a" />
+<text x="450.0" y="20.7" text-anchor="middle" class="title">franco@kali: ~</text>
+<g stroke="#a8a8a8" stroke-width="1.4" fill="none" stroke-linecap="round">
+<line x1="872.96" y1="8.96" x2="887.04" y2="23.04" /><line x1="887.04" y1="8.96" x2="872.96" y2="23.04" />
+<rect x="848.96" y="8.96" width="14.08" height="14.08" />
+<line x1="824.96" y1="23.04" x2="839.04" y2="23.04" />
+</g>
+<foreignObject x="24" y="42" width="852" height="186">
+<div xmlns="http://www.w3.org/1999/xhtml" class="term" style="height: 186px">
+<div><span class="g">┌──(</span><span class="u">franco㉿kali</span><span class="g">)-[</span><span class="p">~</span><span class="g">]</span></div>
+<div><span class="g">└─</span><span class="u">$</span> <span class="type" style="width: 6ch; animation: type 0.6s steps(6) 0.4s both">whoami</span></div>
+<div class="name"><span class="type" style="width: 6.4ch; animation: type 0.5s steps(6) 1.3s both">Franco</span></div>
+<div class="show" style="animation-delay: 2.0s"><span class="g">┌──(</span><span class="u">franco㉿kali</span><span class="g">)-[</span><span class="p">~</span><span class="g">]</span></div>
+<div class="show" style="animation-delay: 2.0s"><span class="g">└─</span><span class="u">$</span> <span class="type" style="width: 20ch; animation: type 1.2s steps(20) 2.3s both">cat especialidad.txt</span></div>
+<div class="desc"><span class="type" style="width: 44ch; animation: type 1.8s steps(44) 3.8s both">Ciberseguridad · Pentesting Web en formación</span></div>
+</div>
+</foreignObject>
+</svg>
