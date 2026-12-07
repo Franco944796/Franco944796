@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,100:7a0000&height=140&text=Franco&fontSize=50&fontColor=f1f1f1&fontAlignY=45&desc=Ciberseguridad%20%C2%B7%20Pentesting%20Web%20en%20formaci%C3%B3n&descSize=18&descAlignY=72" width="100%"/>
+<img src="banner.svg" alt="Franco · Ciberseguridad · Pentesting Web en formación" width="100%"/>
 
 </div>
 
@@ -100,5 +100,5 @@ Dejá las líneas pegadas (sin renglón vacío entre ellas) para que se vean una
 
 <p>
 <img src="https://github.com/Franco944796/github-stats/blob/generated/overview.svg?raw=true" alt="Estadísticas de GitHub" width="49%"/>
-<img src="https://github.com/Franco944796/github-stats/blob/generated/languages.svg?raw=true" alt="Lenguajes más usados" width="49%"/>
+<img src="https://github.com/Franco944796/github-stats/blob/generated/languages.svg?raw=true" alt="Lenguaje principal" width="49%"/>
 </p>
