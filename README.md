@@ -7,16 +7,17 @@
 ### Contribuciones Open Source
 
 <p>
-  <strong>8</strong> PRs mergeados&nbsp;&nbsp;·&nbsp;&nbsp;<strong>3</strong> repositorios&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AFranco944796&type=pullrequests">ver todos</a>
+  <strong>21</strong> PRs mergeados&nbsp;&nbsp;·&nbsp;&nbsp;<strong>4</strong> repositorios&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AFranco944796&type=pullrequests">ver todos</a>
 </p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/projectdiscovery/nuclei-templates"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de ProjectDiscovery"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><strong>nuclei-templates</strong></a> · 3 PRs · <a href="https://github.com/projectdiscovery/nuclei-templates/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei-templates?style=flat&label=stars&color=7a0000" alt="Estrellas de projectdiscovery/nuclei-templates"></a><br>
-  <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18255"><code>#18255</code></a> · Voila: Local File Inclusion (CVE-2024-30265)<br>
-  <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18254"><code>#18254</code></a> · mitmweb: acceso no autenticado a la interfaz web<br>
-  <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18253"><code>#18253</code></a> · devpi: login con credenciales por defecto<br>
+<a href="https://github.com/projectdiscovery/nuclei-templates"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de ProjectDiscovery"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><strong>nuclei-templates</strong></a> · 10 PRs · <a href="https://github.com/projectdiscovery/nuclei-templates/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei-templates?style=flat&label=stars&color=7a0000" alt="Estrellas de projectdiscovery/nuclei-templates"></a><br>
+  <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18276"><code>#18276</code></a> · AstrBot: Path Traversal (CVE-2025-48957)<br>
+  <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18272"><code>#18272</code></a> · jupyter-lsp: falta de autenticación (CVE-2024-22415)<br>
+  <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18258"><code>#18258</code></a> · NiceGUI: Local File Inclusion (CVE-2024-32005)<br>
+  <sub>+ 7 más</sub><br>
 <sub>YAML · templates de Nuclei · CVE · misconfiguraciones</sub>
     </td>
     <td width="50%" valign="top">
@@ -30,9 +31,18 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/HTTPArchive/wappalyzer"><img src="https://github.com/HTTPArchive.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de HTTP Archive"></a> <a href="https://github.com/HTTPArchive/wappalyzer"><strong>Wappalyzer</strong></a> · 1 PR · <a href="https://github.com/HTTPArchive/wappalyzer/stargazers"><img src="https://img.shields.io/github/stars/HTTPArchive/wappalyzer?style=flat&label=stars&color=7a0000" alt="Estrellas de HTTPArchive/wappalyzer"></a><br>
+<a href="https://github.com/HTTPArchive/wappalyzer"><img src="https://github.com/HTTPArchive.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de HTTP Archive"></a> <a href="https://github.com/HTTPArchive/wappalyzer"><strong>Wappalyzer</strong></a> · 2 PRs · <a href="https://github.com/HTTPArchive/wappalyzer/stargazers"><img src="https://img.shields.io/github/stars/HTTPArchive/wappalyzer?style=flat&label=stars&color=7a0000" alt="Estrellas de HTTPArchive/wappalyzer"></a><br>
+  <a href="https://github.com/HTTPArchive/wappalyzer/pull/440"><code>#440</code></a> · govCMS: barras escapadas dos veces en los patrones<br>
   <a href="https://github.com/HTTPArchive/wappalyzer/pull/437"><code>#437</code></a> · Las pruebas de WebPageTest corren solo sobre los primeros 5 sitios<br>
 <sub>JavaScript · detección de tecnologías web · CI</sub>
+    </td>
+    <td width="50%" valign="top">
+<a href="https://github.com/enthec/webappanalyzer"><img src="https://github.com/enthec.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de Enthec"></a> <a href="https://github.com/enthec/webappanalyzer"><strong>webappanalyzer</strong></a> · 5 PRs · <a href="https://github.com/enthec/webappanalyzer/stargazers"><img src="https://img.shields.io/github/stars/enthec/webappanalyzer?style=flat&label=stars&color=7a0000" alt="Estrellas de enthec/webappanalyzer"></a><br>
+  <a href="https://github.com/enthec/webappanalyzer/pull/569"><code>#569</code></a> · Puntos sin escapar en los patrones de dominio de 10 tecnologías<br>
+  <a href="https://github.com/enthec/webappanalyzer/pull/568"><code>#568</code></a> · Typecho: patrón de URL corregido, escapa el ? y acepta referers https<br>
+  <a href="https://github.com/enthec/webappanalyzer/pull/567"><code>#567</code></a> · PDF.js: patrón de URL corregido, escapa el ? y acepta cualquier nombre de archivo<br>
+  <sub>+ 2 más</sub><br>
+<sub>JSON · detección de tecnologías web · regex</sub>
     </td>
   </tr>
 </table>
