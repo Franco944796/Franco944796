@@ -7,25 +7,25 @@
 ### Contribuciones Open Source
 
 <p>
-  <strong>21</strong> PRs mergeados&nbsp;&nbsp;·&nbsp;&nbsp;<strong>4</strong> repositorios&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AFranco944796&type=pullrequests">ver todos</a>
+  <strong>30</strong> PRs mergeados&nbsp;&nbsp;·&nbsp;&nbsp;<strong>4</strong> repositorios&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AFranco944796&type=pullrequests">ver todos</a>
 </p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/projectdiscovery/nuclei-templates"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de ProjectDiscovery"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><strong>nuclei-templates</strong></a> · 10 PRs · <a href="https://github.com/projectdiscovery/nuclei-templates/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei-templates?style=flat&label=stars&color=7a0000" alt="Estrellas de projectdiscovery/nuclei-templates"></a><br>
+<a href="https://github.com/projectdiscovery/nuclei-templates"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de ProjectDiscovery"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><strong>nuclei-templates</strong></a> · 13 PRs · <a href="https://github.com/projectdiscovery/nuclei-templates/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei-templates?style=flat&label=stars&color=7a0000" alt="Estrellas de projectdiscovery/nuclei-templates"></a><br>
+  <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18257"><code>#18257</code></a> · Litestar: Path Traversal en archivos estáticos (CVE-2024-32982)<br>
   <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18276"><code>#18276</code></a> · AstrBot: Path Traversal (CVE-2025-48957)<br>
   <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18272"><code>#18272</code></a> · jupyter-lsp: falta de autenticación (CVE-2024-22415)<br>
-  <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18258"><code>#18258</code></a> · NiceGUI: Local File Inclusion (CVE-2024-32005)<br>
-  <sub>+ 7 más</sub><br>
+  <sub>+ 10 más</sub><br>
 <sub>YAML · templates de Nuclei · CVE · misconfiguraciones</sub>
     </td>
     <td width="50%" valign="top">
-<a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de Maigret"></a> <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 4 PRs · <a href="https://github.com/soxoj/maigret/stargazers"><img src="https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=stars&color=7a0000" alt="Estrellas de soxoj/maigret"></a><br>
+<a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de Maigret"></a> <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 10 PRs · <a href="https://github.com/soxoj/maigret/stargazers"><img src="https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=stars&color=7a0000" alt="Estrellas de soxoj/maigret"></a><br>
+  <a href="https://github.com/soxoj/maigret/pull/3688"><code>#3688</code></a> · Check de GitCode: el sitio respondía 418 a la request por defecto<br>
+  <a href="https://github.com/soxoj/maigret/pull/3687"><code>#3687</code></a> · Check de Xing: cambió el orden de atributos del meta og:type<br>
   <a href="https://github.com/soxoj/maigret/pull/3673"><code>#3673</code></a> · El check de Anilist ahora usa la API GraphQL<br>
-  <a href="https://github.com/soxoj/maigret/pull/3672"><code>#3672</code></a> · Check de chaos.social: la instancia rechazaba los headers por defecto<br>
-  <a href="https://github.com/soxoj/maigret/pull/3666"><code>#3666</code></a> · Cuatro checks con marcadores de "no encontrado" desactualizados<br>
-  <sub>+ 1 más</sub><br>
+  <sub>+ 7 más</sub><br>
 <sub>Python · OSINT · checks de sitios</sub>
     </td>
   </tr>
