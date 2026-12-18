@@ -7,17 +7,17 @@
 ### Contribuciones Open Source
 
 <p>
-  <strong>30</strong> PRs mergeados&nbsp;&nbsp;·&nbsp;&nbsp;<strong>4</strong> repositorios&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AFranco944796&type=pullrequests">ver todos</a>
+  <strong>36</strong> PRs mergeados&nbsp;&nbsp;·&nbsp;&nbsp;<strong>4</strong> repositorios&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3AFranco944796&type=pullrequests">ver todos</a>
 </p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/projectdiscovery/nuclei-templates"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de ProjectDiscovery"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><strong>nuclei-templates</strong></a> · 13 PRs · <a href="https://github.com/projectdiscovery/nuclei-templates/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei-templates?style=flat&label=stars&color=7a0000" alt="Estrellas de projectdiscovery/nuclei-templates"></a><br>
+<a href="https://github.com/projectdiscovery/nuclei-templates"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="Logo de ProjectDiscovery"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><strong>nuclei-templates</strong></a> · 19 PRs · <a href="https://github.com/projectdiscovery/nuclei-templates/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei-templates?style=flat&label=stars&color=7a0000" alt="Estrellas de projectdiscovery/nuclei-templates"></a><br>
+  <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18277"><code>#18277</code></a> · Flask-MonitoringDashboard: credenciales por defecto<br>
   <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18257"><code>#18257</code></a> · Litestar: Path Traversal en archivos estáticos (CVE-2024-32982)<br>
   <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18276"><code>#18276</code></a> · AstrBot: Path Traversal (CVE-2025-48957)<br>
-  <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18272"><code>#18272</code></a> · jupyter-lsp: falta de autenticación (CVE-2024-22415)<br>
-  <sub>+ 10 más</sub><br>
+  <sub>+ 16 más</sub><br>
 <sub>YAML · templates de Nuclei · CVE · misconfiguraciones</sub>
     </td>
     <td width="50%" valign="top">
