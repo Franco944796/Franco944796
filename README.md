@@ -66,7 +66,7 @@ Estudiante de la **Licenciatura en Informática** con interés en la **Cibersegu
 
 ---
 
-### Certificaciones
+### Certificaciones relevantes
 
 <a href="https://hack4u.io/certificate/4960-0015-8502-7629"><img src="certificados/hack4u-introduccion-linux.jpg" alt="Hack4u - Introducción a Linux" width="320"/> </a> 
 
